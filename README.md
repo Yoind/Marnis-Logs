@@ -5,13 +5,9 @@ Tracks your Black Desert Online grind sessions: loot, silver, kills and Agris us
 ## Install
 
 1. **Download** the latest installer from the [Releases](https://github.com/Yoind/BDO-loot-tracker/releases) page and run it.
-2. **Install Python 3.10.6** from [python.org](https://www.python.org/downloads/release/python-3106/).
-   Tick **Add Python to PATH** on the first screen of the installer.
-3. **Install scapy.** Open Command Prompt and run:
-   ```
-   pip install scapy
-   ```
-4. Pick how the app reads game packets, then start the app.
+2. Pick how the app reads game packets, then start the app.
+
+Python and scapy are bundled with the app, so there is nothing else to install.
 
 ## Packet capture
 
@@ -30,9 +26,13 @@ Nothing else to install.
 1. Install [Npcap](https://npcap.com/#download).
 2. Set **Method** to **Npcap**.
 
+## Character detection
+
+Turn on **Detect the character I'm playing** in **Settings - Tracking** to see your character's name, class and stance (Awakening or Succession) in the live loot window title bar. It's detected when you log in, swap characters or switch stance.
+
 ## Tips
 
 - Setup the keybinds.
 - Start tracking before your first kill.
 - Changes to the capture method apply the next time tracking starts.
-- If loot isn't being counted, check that Python is on your PATH: `python --version` should print `3.10.6`.
+- If loot isn't being counted, check the capture method and, with raw sockets, that the app is running as administrator.
