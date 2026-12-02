@@ -1,4 +1,4 @@
-# BDO Loot Tracker
+# Marni's Logs
 
 Tracks your Black Desert Online grind sessions: loot, silver, kills and Agris usage, with a live loot window.
 
